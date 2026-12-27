@@ -29,10 +29,10 @@ module top_vl53l0x_arty_a7 #(
     input  wire [1:0] sw,            // sw[0]: Hold measurement, sw[1]: Mute UART
     input  wire [1:0] btn,           // btn[0]: Soft reset (D9), btn[1]: 100mm Calibrate (C9)
 
-    // Pmod JA Header -> VL53L0X Sensor
-    inout  wire       ja_scl,        // JA1 (Pin G13) -> VL53L0X SCL
-    inout  wire       ja_sda,        // JA2 (Pin B11) -> VL53L0X SDA
-    output wire       ja_xshut,      // JA3 (Pin A11) -> VL53L0X XSHUT
+    // Pmod JA Header -> VL53L0X Sensor (matches arty_a7_35t.xdc)
+    inout  wire       ja_scl,        // JA4 (Pin D12) -> VL53L0X SCL
+    inout  wire       ja_sda,        // JA3 (Pin A11) -> VL53L0X SDA
+    output wire       ja_xshut,      // JA1 (Pin G13) -> VL53L0X XSHUT
 
     // On-board USB-UART Bridge
     output wire       uart_txd_in,   // FPGA TX -> PC RX (Pin D10)
